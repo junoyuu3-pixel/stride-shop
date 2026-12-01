@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef4f8"/><stop offset="1" stop-color="#dfeaf2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <ellipse cx="600" cy="820" rx="330" ry="34" fill="#000" opacity="0.10"/>
+  
+  <g transform="translate(0 0) rotate(0 600 600) scale(1)">
+    <!-- outsole -->
+    <path d="M250 735 Q250 792 330 792 H870 Q950 792 950 735 Q950 702 895 698 Q800 710 700 704 Q560 698 420 704 Q330 706 250 735 Z" fill="#4d5860"/>
+    <!-- midsole -->
+    <path d="M245 655 Q245 612 305 612 H895 Q955 612 955 655 Q955 700 900 700 H300 Q245 700 245 655 Z" fill="#f3f0e8"/>
+    <!-- upper -->
+    <path d="M300 660 L300 520 Q300 470 360 450 Q405 435 430 398 Q460 378 500 378 L530 378 Q560 395 585 432 Q650 470 720 492 Q810 528 865 590 Q900 630 900 660 Z" fill="#e9eef2"/>
+    <!-- heel counter -->
+    <path d="M300 660 L300 530 Q300 497 336 483 L352 483 L352 660 Z" fill="#c9d3da"/>
+    <!-- toe overlay -->
+    <path d="M830 660 Q815 585 755 555 Q880 590 900 660 Z" fill="#ffffff" opacity="0.92"/>
+    <!-- mudguard -->
+    <path d="M300 648 Q600 664 900 648 L900 660 Q600 676 300 660 Z" fill="#f3f0e8"/>
+    <!-- side stripe waves -->
+    <path d="M356 556 Q560 494 790 554" fill="none" stroke="#6fb3ff" stroke-width="26" stroke-linecap="round"/>
+    <path d="M356 601 Q560 539 790 599" fill="none" stroke="#6fb3ff" stroke-width="13" stroke-linecap="round" opacity="0.85"/>
+    <!-- collar padding -->
+    <path d="M300 520 Q300 478 358 460 Q400 446 424 406" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.55"/>
+    <!-- laces -->
+    <g stroke="#ffffff" stroke-width="14" stroke-linecap="round">
+      <path d="M492 408 L556 436"/>
+      <path d="M527 424 L591 452"/>
+      <path d="M562 440 L626 468"/>
+      <path d="M597 456 L661 484"/>
+    </g>
+    <g fill="#c9d3da">
+      <circle cx="492" cy="408" r="8"/><circle cx="556" cy="436" r="8"/>
+      <circle cx="591" cy="452" r="8"/><circle cx="626" cy="468" r="8"/>
+      <circle cx="527" cy="424" r="8"/><circle cx="661" cy="484" r="8"/>
+      <circle cx="562" cy="440" r="8"/><circle cx="597" cy="456" r="8"/>
+    </g>
+    <!-- tongue tag -->
+    <rect x="496" y="380" width="52" height="26" rx="6" fill="#c9d3da"/>
+    <circle cx="522" cy="393" r="4" fill="#6fb3ff"/>
+  </g>
+</svg>
